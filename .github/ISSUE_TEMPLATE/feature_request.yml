@@ -1,0 +1,11 @@
+name: Idea
+description: Qualcosa che Spina potrebbe fare. Something Spina could do.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: L'idea / The idea
+      description: Cosa vorresti e perché. What you'd like and why.
+    validations:
+      required: true

@@ -1,0 +1,23 @@
+name: Problema / Problem
+description: Qualcosa non funziona come dovrebbe. Something doesn't work as it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Cosa succede / What happens
+      description: Cosa hai fatto, cosa ti aspettavi, cosa è successo. What you did, what you expected, what happened.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: App, macOS, Mac
+      description: Compilato dall'app (Aiuto › Segnala un problema). Filled in by the app (Help › Report a Problem).
+      placeholder: Spina 0.1.0 (3) · macOS 26.1.0 · x86_64 · it
+  - type: input
+    id: item
+    attributes:
+      label: App o strumento / App or tool
+      description: Quale riga dava il problema, se una. Which row had the problem, if any.
+      placeholder: llama.cpp
