@@ -3,7 +3,7 @@
 # Cask di Spina per il tap GGuidotz/homebrew-tap. Version e sha256 li aggiorna release.sh.
 cask "spina" do
   version "0.1.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "cc0c4aa5bfd04afce35586f35312c1f534edcaeafc3dfce801aa5c2007a71815"
 
   url "https://github.com/GGuidotz/spina/releases/download/v#{version}/Spina-#{version}.dmg"
   name "Spina"
